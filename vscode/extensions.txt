@@ -1,0 +1,9 @@
+anthropic.claude-code
+cesium.gltf-vscode
+cloudedcat.vscode-model-viewer
+donjayamanne.githistory
+eamodio.gitlens
+esbenp.prettier-vscode
+ritwickdey.liveserver
+vue.volar
+wejectchan.vue3-snippets-for-vscode

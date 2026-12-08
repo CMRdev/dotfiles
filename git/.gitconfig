@@ -1,0 +1,7 @@
+[user]
+	name = chenmingren
+	email = mingrenchen@taosdata.com
+[init]
+	defaultBranch = main
+[core]
+	excludesfile = ~/.gitignore_global

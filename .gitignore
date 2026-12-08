@@ -1,0 +1,8 @@
+# 绝不提交本机私密文件
+.DS_Store
+*.local
+*.secret
+*.secrets
+.env
+.env.*
+*.bak.*
