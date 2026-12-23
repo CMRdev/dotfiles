@@ -50,6 +50,7 @@ macOS 个人开发环境配置与一键恢复仓库。
    - **ToDesk**：官网下载 `.pkg` 安装
    - **Apex CLI**（`~/.apex`、`~/.local/bin/apex`）：按公司内部文档安装并配置 `~/.apex/config.yaml`
    - **OpenVPN Connect**：打开后重新导入 `.ovpn` 配置文件
+   - **Meegle CLI**（飞书项目 CLI，npm 全局包，装在 nvm 的 Node 22 下）：`npm install -g @lark-project/meegle`；`~/.agents/skills/meegle` 为其 Agent 技能，本机配置在 `~/.meegle/`（不进 Git）
    - **Claude Code / ZCode / CC Switch**：登录后按需恢复账号与 API 配置
 5. **新开一个终端窗口**，检查 `node -v`、`java -version`、`mvn -v`、`python3 --version`、`git config --global --list`。
 
@@ -65,6 +66,7 @@ macOS 个人开发环境配置与一键恢复仓库。
   ```bash
   brew bundle dump --force --file=~/dotfiles/Brewfile
   ```
+  > ⚠️ `brew bundle dump` 只导出由 brew 管理的条目。本机多数软件是手动安装的（`brew bundle check` 会把它们列为待安装项），直接 dump 会把这些条目从清单里丢掉，这种情况请手动在 `Brewfile` 追加一行。
 - **同步 Docker 配置变更**：若在 Docker Desktop 修改了 Engine 设置，可手动同步回仓库：
   ```bash
   cp ~/.docker/daemon.json ~/dotfiles/docker/daemon.json

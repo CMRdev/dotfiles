@@ -1,4 +1,7 @@
 {
     "claudeCode.preferredLocation": "panel",
-    "extensions.ignoreRecommendations": true
+    "extensions.ignoreRecommendations": true,
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
 }

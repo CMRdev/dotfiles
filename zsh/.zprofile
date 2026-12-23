@@ -1,5 +1,6 @@
-# Docker Desktop CLI
-export PATH="$PATH:$HOME/.docker/bin"
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/it/.docker/bin"
+# End of Docker Desktop section.
 
 # Apex CLI and component scripts
 export PATH="$HOME/.local/bin:$HOME/.apex/scripts:$PATH"

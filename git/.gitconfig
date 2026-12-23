@@ -5,3 +5,4 @@
 	defaultBranch = main
 [core]
 	excludesfile = ~/.gitignore_global
+	quotePath = false
